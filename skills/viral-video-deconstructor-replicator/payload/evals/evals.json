@@ -1,0 +1,26 @@
+{
+  "skill_name": "viral-video-deconstructor-replicator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我拆解这个抖音爆款视频：https://v.douyin.com/xxxxx，分析它的开头钩子、情绪曲线和爆款因子，并生成一份可以复刻的脚本和分镜蓝图。",
+      "expected_output": "一份包含基础信息、内容结构、视觉语言、情绪与互动分析、爆款因子、复刻脚本、分镜蓝图、衍生创意、可复用作法清单和自检报告的完整 Markdown 文档。分镜蓝图必须包含表格，时间码统一为 MM:SS。",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "prompt": "我上传了一个本地 MP4 文件 /tmp/my_video.mp4，请只做标准深度的爆款拆解，不要生成复刻脚本，但要包含情绪峰值节点和爆款因子。",
+      "expected_output": "一份 Markdown 报告，包含 1-5 章和 10 自检报告；第 6、7、8 章应说明未生成，或标记为不适用。",
+      "files": ["/tmp/my_video.mp4"],
+      "assertions": []
+    },
+    {
+      "id": 3,
+      "prompt": "批量分析以下 3 条短视频：B站 https://b23.tv/aaaaaa、小红书 https://xhslink.com/bbbbbb、快手 https://v.kuaishou.com/cccccc。每条都要独立拆解，最后给出横向对比总结。",
+      "expected_output": "三条独立报告（每条均包含 1-10 章），以及末尾的批量横向对比总结。自检报告需覆盖批量处理完整性。",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
